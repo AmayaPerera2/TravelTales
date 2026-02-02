@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1A3F51B5">
+
+    <!-- ===== Hero (reuses id=constraintLayout2) ===== -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/constraintLayout2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.55"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <!-- hero image -->
+
+            <!-- bottom gradient for readability -->
+
+            <!-- back button (keeps your id) -->
+            <ImageView
+                android:id="@+id/image_background"
+                android:layout_width="match_parent"
+                android:layout_height="443dp"
+                android:background="@color/white"
+                android:scaleType="centerCrop"
+                android:src="@drawable/on3c" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:layout_gravity="bottom"
+
+                android:backgroundTint="@color/white" />
+
+            <ImageButton
+                android:id="@+id/imageView5"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="start|top"
+                android:layout_margin="16dp"
+
+                android:contentDescription="@string/back"
+                android:src="@drawable/back" />
+
+            <!-- big headline over image (keeps id=textView2) -->
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="377dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:layout_margin="20dp"
+                android:text="Find Your Way Around Sri Lanka"
+                android:textColor="@color/main"
+                android:textSize="24sp" />
+
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ===== Bottom content card ===== -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/contentCard"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:translationY="-20dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout2">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="297dp"
+            android:background="@color/white"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- subtitle (keeps id=textView3) -->
+            <TextView
+                android:id="@+id/textView3"
+                android:layout_width="316dp"
+                android:layout_height="81dp"
+                android:text="Start Your Next Journey"
+                android:textColor="#14171A"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="304dp"
+                android:layout_height="95dp"
+                android:layout_marginTop="8dp"
+                android:text="Discover stunning places, tips, and curated packages to make travel effortless."
+                android:textColor="#5F6368"
+                android:textSize="16sp" />
+
+            <!-- primary action (keeps id=button3) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/button3"
+                style="@style/Widget.Material3.Button.ElevatedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_gravity="end"
+                android:layout_marginTop="16dp"
+                android:text="Get Started"
+                android:textColor="@color/white"
+                android:textColorLink="@color/white"
+                app:backgroundTint="@color/main"
+                app:cornerRadius="24dp"
+                app:iconGravity="textEnd"
+                app:iconPadding="8dp"
+                app:layout_constraintEnd_toEndOf="parent" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- not used now, but kept to avoid ID errors if referenced in code -->
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:visibility="gone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

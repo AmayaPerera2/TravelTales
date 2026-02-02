@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:background="#1A3F51B5"
+    tools:context=".onboardscreen2">
+
+    <ImageView
+        android:id="@+id/imgWorldMap"
+        android:layout_width="441dp"
+        android:layout_height="801dp"
+        android:layout_marginBottom="80dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/on1"
+        app:layout_constraintBottom_toTopOf="@+id/cardDescription"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.378" />
+
+
+    <!-- 🔵 Page Indicators -->
+
+    <!-- 📄 Description Card -->
+    <TextView
+        android:id="@+id/tvSkip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="36dp"
+        android:text="Skip"
+        android:textColor="#444444"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="end"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="338dp"
+                android:layout_height="103dp"
+                android:paddingBottom="12dp"
+                android:text="With TravelTales, embark on a breathtaking journey across Sri Lanka."
+                android:textColor="#000000"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="341dp"
+                android:layout_height="65dp"
+                android:lineSpacingExtra="3dp"
+                android:paddingBottom="8dp"
+                android:text="🔍 Just enter a location to explore stunning photos, must-see spots, and travel tips."
+                android:textColor="#444444"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="342dp"
+                android:layout_height="109dp"
+                android:lineSpacingExtra="3dp"
+                android:paddingBottom="16dp"
+                android:text="✨ Skip the stress! Choose from our curated travel packages and make your trip effortless and unforgettable."
+                android:textColor="#444444"
+                android:textSize="16sp" />
+
+            <!-- Next button -->
+
+            <Button
+                android:id="@+id/btnNext"
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/main"
+                android:text="Next"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="47dp"
+        android:layout_height="39dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="348dp"
+        android:src="@drawable/back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

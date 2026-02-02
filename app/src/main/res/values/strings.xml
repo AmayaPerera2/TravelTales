@@ -1,0 +1,28 @@
+<resources>
+    <string name="desc_header_image">Beach header</string>
+    <string name="back">Back</string>
+    <string name="hint_where_going">where are you going?</string>
+    <string name="search">search</string>
+    <string name="app_name">Travel Tales</string>
+    <!-- places -->
+    <string name="anu">Anuradhapura</string>
+    <string name="kandy">Kandy</string>
+    <string name="katharagama">Katharagama</string>
+    <string name="polonnaruwa">Polonnaruwa</string>
+    <string name="dambulla">Dabulla</string>
+    <string name="galle">Galle</string>
+
+    <!-- bottom nav -->
+    <string name="home">Home</string>
+    <string name="explore">Explore</string>
+    <string name="booking">My Booking</string>
+    <string name="profile">Profile</string>
+
+    <!-- payments -->
+    <string name="add_payment">Add payment</string>
+    <string name="name_on_card">Name On Card</string>
+    <string name="card_number">Card Number</string>
+    <string name="expiry_date">Expiry Date</string>
+    <string name="security_code">Security Code</string>
+    <string name="check_out">Check Out</string>
+</resources>
